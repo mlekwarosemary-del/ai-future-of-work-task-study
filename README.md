@@ -20,10 +20,10 @@ The workbook calculates an **AI Opportunity Score** and a **Human Oversight Scor
 
 ## Files
 
-- `data/task_impact_assessment.csv` — flat source dataset
+- `task_impact_assessment.csv` — flat source dataset
 - `AI_Future_of_Work_Task_Study.xlsx` — formatted workbook with formulas, summaries, and a chart
 - `methodology.md` — scoring rules and limitations
-- `analysis/analysis_report.md` — conclusions from the illustrative dataset
+- `analysis_report.md` — conclusions from the illustrative dataset
 - `prompts.md` — reproducible analysis prompts
 
 ## Main takeaway
